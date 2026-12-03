@@ -10,8 +10,8 @@
   const STORE = "iap-quiz-v1";
   const CHAPTER_COLOURS = { nature: "#ff7eb0", state: "#1fb5a3", society: "#ffd23f", economy: "#9d84ff" };
   const MUSIC = {
-    title: "assets/audio/music/carefree.mp3",
-    quiz: "assets/audio/music/deliberate-thought.mp3"
+    title: "assets/audio/music/haydn-lark-quartet.mp3",
+    quiz: "assets/audio/music/bach-goldberg-aria.mp3"
   };
 
   const $ = (s, el = document) => el.querySelector(s);

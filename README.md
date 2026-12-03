@@ -63,8 +63,8 @@ Answer options are shuffled for every student and carry no ideology labels, so s
 
 | When | Track |
 |---|---|
-| Title screen | "Carefree" by Kevin MacLeod |
-| While answering | "Deliberate Thought" by Kevin MacLeod |
+| Title screen | Haydn, *"The Lark" String Quartet*, 1st movement (Musopen String Quartet) |
+| While answering | Bach, *Goldberg Variations: Aria* (Kimiko Ishizaka, piano) |
 | Conservatism result | Elgar, *Pomp and Circumstance March No. 1* (Prince's Band, 1910) |
 | Liberalism result | *La Marseillaise* (Sousa's Band, 1909) |
 | Socialism result | *The Internationale* (1925 orchestral recording) |
