@@ -11,7 +11,7 @@
   const CHAPTER_COLOURS = { nature: "#ff7eb0", state: "#1fb5a3", society: "#ffd23f", economy: "#9d84ff" };
   const MUSIC = {
     title: "assets/audio/music/carefree.mp3",
-    quiz: "assets/audio/music/deliberate-thought.mp3"
+    quiz: "assets/audio/music/the-logic-of-keys.mp3"
   };
 
   const $ = (s, el = document) => el.querySelector(s);

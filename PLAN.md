@@ -266,7 +266,7 @@ the volume is low by default, and the setting is remembered. The game works full
 - **Scoring balance:** Q12B now gives Modern Liberal 2 points (Keynes was a liberal), so Liberalism's maximum score is closer to the other two.
 - **Music:**
   - Title: "Carefree" (Kevin MacLeod) for a light, fun start.
-  - Questions: "Deliberate Thought".
+  - Questions: "The Logic of Keys" (supplied by the quiz author; replaced "Deliberate Thought").
   - Conservatism: Elgar's *Pomp and Circumstance No. 1* (1910 recording).
   - Liberalism: *La Marseillaise* (1909): liberty and the revolutions that inspired liberal thought. No public-domain *Ode to Joy* recording could be downloaded.
   - Socialism: *The Internationale* (1925).

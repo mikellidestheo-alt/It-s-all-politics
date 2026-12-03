@@ -6,7 +6,7 @@ All assets are public domain or openly licensed. See also `credits.html` (shown 
 | File | Used for | Source | Licence |
 |---|---|---|---|
 | `carefree.mp3` | Title screen | [“Carefree” by Kevin MacLeod (incompetech.com)](https://incompetech.com/music/royalty-free/) | CC BY 4.0 |
-| `deliberate-thought.mp3` | Question screens | [“Deliberate Thought” by Kevin MacLeod (incompetech.com)](https://incompetech.com/music/royalty-free/) | CC BY 4.0 |
+| `the-logic-of-keys.mp3` | Question screens | “The Logic of Keys”, supplied by the quiz author | Used with permission of the quiz author |
 | `pomp-and-circumstance.mp3` | Conservatism result | [Elgar, Pomp and Circumstance March No. 1 (featuring the “Land of Hope and Glory” tune). Prince's Band, recorded 1910. Library of Congress National Jukebox](https://archive.org/details/loc-jukebox-762373-pomp-and-circumstance-march) | Public domain |
 | `la-marseillaise.mp3` | Liberalism result | [Rouget de Lisle, La Marseillaise. Sousa's Band, recorded 1909. Library of Congress National Jukebox](https://archive.org/details/loc-jukebox-128287-la-marseillaise) | Public domain |
 | `the-internationale.mp3` | Socialism result | [Degeyter, The Internationale (“Internationalen”). Swedish military orchestra, Concert Record Gramophone, 1925](https://archive.org/details/78_13233-Internationalen) | Public domain (recording published 1925) |

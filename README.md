@@ -59,7 +59,7 @@ Answer options are shuffled for every student and carry no ideology labels, so s
 | When | Track |
 |---|---|
 | Title screen | "Carefree" by Kevin MacLeod |
-| While answering | "Deliberate Thought" by Kevin MacLeod |
+| While answering | "The Logic of Keys" (supplied by the quiz author) |
 | Conservatism result | Elgar, *Pomp and Circumstance March No. 1* (Prince's Band, 1910) |
 | Liberalism result | *La Marseillaise* (Sousa's Band, 1909) |
 | Socialism result | *The Internationale* (1925 orchestral recording) |
