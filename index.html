@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>It's All Politics: Which Ideology Are You?</title>
+  <meta name="description" content="A personality quiz for A Level Politics: are you a conservative, a liberal or a socialist?">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="paper" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <button class="brand" id="homeBtn" type="button" title="Back to the start">
+      <span class="brand-rosette" aria-hidden="true"></span>
+      <span>It's All Politics</span>
+    </button>
+    <button class="sound-btn" id="soundBtn" type="button" aria-pressed="true" title="Music and sound on/off">
+      <span class="sound-on">🔊 Sound on</span><span class="sound-off">🔇 Sound off</span>
+    </button>
+  </header>
+
+  <main id="app">
+    <!-- ============ TITLE ============ -->
+    <section id="screen-title" class="screen active" aria-labelledby="title-h">
+      <div class="title-grid">
+        <div class="title-copy">
+          <p class="sticker sticker-yellow">Edexcel A Level Politics • Core Political Ideas</p>
+          <h1 id="title-h">Which <span class="squiggle">ideology</span> are&nbsp;you?</h1>
+          <p class="lead">12 questions on 4 big debates. Pick what you <em>really</em> believe and explain why, then find out how much Conservative, Liberal or Socialist you are.</p>
+
+          <ol class="steps">
+            <li><b>Choose</b><span>the answer closest to your view</span></li>
+            <li><b>Explain</b><span>your reasoning in a sentence or two</span></li>
+            <li><b>Discover</b><span>your ideology, strand and thinkers</span></li>
+          </ol>
+
+          <form id="startForm" class="start-form" autocomplete="off">
+            <label for="nameInput" class="hand">What's your first name? <small>(optional, for your printout)</small></label>
+            <div class="start-row">
+              <input id="nameInput" maxlength="30" placeholder="e.g. Alex">
+              <button class="btn btn-big btn-go" type="submit">Start the quiz →</button>
+            </div>
+            <button id="resumeBtn" class="btn btn-ghost" type="button" hidden>↺ Carry on where you left off</button>
+          </form>
+        </div>
+
+        <figure class="polaroid tilt-r title-art">
+          <img src="assets/images/art/title-commons.jpg" alt="Painting of William Pitt addressing a crowded House of Commons in 1793">
+          <figcaption class="hand">The House of Commons, 1793–94</figcaption>
+          <span class="rosette-badge r-con" aria-hidden="true">C</span>
+          <span class="rosette-badge r-lib" aria-hidden="true">L</span>
+          <span class="rosette-badge r-soc" aria-hidden="true">S</span>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ CHAPTER CARD ============ -->
+    <section id="screen-chapter" class="screen" aria-live="polite">
+      <div class="chapter-card">
+        <div class="chapter-text">
+          <p class="chapter-num" id="chapterNum">Chapter 1 of 4</p>
+          <h2 id="chapterTitle">Human Nature</h2>
+          <ul class="chapter-tags" id="chapterTags"></ul>
+          <p class="chapter-blurb" id="chapterBlurb"></p>
+          <button class="btn btn-big btn-go" id="chapterGo" type="button">Let's go →</button>
+        </div>
+        <figure class="polaroid tilt-l">
+          <img id="chapterImg" src="" alt="">
+          <figcaption class="hand" id="chapterCaption"></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ QUESTION ============ -->
+    <section id="screen-question" class="screen">
+      <div class="progress" id="progress" aria-hidden="true"></div>
+      <div class="q-card">
+        <p class="q-meta"><span id="qCount">Question 1 of 12</span> • <span id="qChapter">Human Nature</span></p>
+        <h2 id="qText" class="q-text"></h2>
+
+        <fieldset class="options" id="options">
+          <legend class="sr-only">Choose one answer</legend>
+        </fieldset>
+
+        <div class="why">
+          <label for="whyBox" class="hand why-label">Why? Explain your choice ✍️</label>
+          <div class="terms" id="terms" aria-label="Power words you could use"></div>
+          <textarea id="whyBox" rows="3" placeholder="I chose this because…"></textarea>
+          <p class="why-meter" id="whyMeter" aria-live="polite"></p>
+        </div>
+
+        <div class="q-nav">
+          <button class="btn btn-ghost" id="backBtn" type="button">← Back</button>
+          <button class="btn btn-go" id="nextBtn" type="button" disabled>Next →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COUNTING ============ -->
+    <section id="screen-counting" class="screen">
+      <div class="counting">
+        <div class="ballot-box" aria-hidden="true">
+          <div class="ballot b1"></div><div class="ballot b2"></div><div class="ballot b3"></div>
+          <div class="box-front">BALLOT BOX</div>
+        </div>
+        <h2>Counting the votes…</h2>
+        <p class="hand">The returning officer is shuffling papers nervously</p>
+      </div>
+    </section>
+
+    <!-- ============ RESULTS ============ -->
+    <section id="screen-results" class="screen">
+      <div id="results"></div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    Made for Edexcel A Level Politics students •
+    <a href="credits.html">Image, music &amp; font credits</a> •
+    Your answers stay on this device; nothing is sent anywhere.
+  </footer>
+
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <audio id="music" preload="none" loop></audio>
+
+  <script src="js/questions.js"></script>
+  <script src="js/ideologies.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

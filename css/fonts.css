@@ -1,0 +1,7 @@
+/* Fonts: Fraunces, Nunito, Caveat. SIL Open Font License 1.1 (Google Fonts) */
+@font-face{font-family:'Caveat';font-weight:600;font-style:normal;font-display:swap;src:url('../assets/fonts/caveat-600.ttf') format('truetype');}
+@font-face{font-family:'Fraunces';font-weight:600;font-style:normal;font-display:swap;src:url('../assets/fonts/fraunces-600.ttf') format('truetype');}
+@font-face{font-family:'Fraunces';font-weight:800;font-style:normal;font-display:swap;src:url('../assets/fonts/fraunces-800.ttf') format('truetype');}
+@font-face{font-family:'Nunito';font-weight:400;font-style:normal;font-display:swap;src:url('../assets/fonts/nunito-400.ttf') format('truetype');}
+@font-face{font-family:'Nunito';font-weight:600;font-style:normal;font-display:swap;src:url('../assets/fonts/nunito-600.ttf') format('truetype');}
+@font-face{font-family:'Nunito';font-weight:800;font-style:normal;font-display:swap;src:url('../assets/fonts/nunito-800.ttf') format('truetype');}

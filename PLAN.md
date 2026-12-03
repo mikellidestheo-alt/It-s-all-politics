@@ -143,7 +143,7 @@ Tags in [brackets] are hidden from students. Option order is shuffled in the gam
 
 **Q12. A recession pushes unemployment to 3 million. The government should…**
 - A. Cut taxes and red tape and let the market recover by itself. [Neo-lib 2, Classical Lib 1] *(Thatcher, Smith)*
-- B. Borrow and spend to boost demand and create jobs. [Modern Lib 1, Social Dem 1, One-Nation 1] *(Keynes)*
+- B. Borrow and spend to boost demand and create jobs. [Modern Lib 2, Social Dem 1, One-Nation 1] *(Keynes)*
 - C. Invest in training and skills: "a hand up, not a handout". [Third Way 2] *(Giddens)*
 - D. Treat it as evidence that crises are built into capitalism. [Marxism 2]
 
@@ -258,3 +258,18 @@ the volume is low by default, and the setting is remembered. The game works full
 - **"Explore all ideologies"** page, to use as a revision tool.
 - **Class results:** an optional Google Form link at the end so students submit their % and explanations.
 - **Extension:** extra rounds on the optional ideologies (e.g. feminism, nationalism, ecologism).
+
+---
+
+## 11. Build notes (what changed from this plan)
+- **Built.** See `README.md` for how to play, edit and publish.
+- **Scoring balance:** Q12B now gives Modern Liberal 2 points (Keynes was a liberal), so Liberalism's maximum score is closer to the other two.
+- **Music:**
+  - Title: "Carefree" (Kevin MacLeod) for a light, fun start.
+  - Questions: "Deliberate Thought".
+  - Conservatism: Elgar's *Pomp and Circumstance No. 1* (1910 recording).
+  - Liberalism: *La Marseillaise* (1909): liberty and the revolutions that inspired liberal thought. No public-domain *Ode to Joy* recording could be downloaded.
+  - Socialism: *The Internationale* (1925).
+  - Sound effects are generated in the browser, so they need no audio files.
+- **Portraits:** free images exist for all 15 Edexcel thinkers and the key figures, so no fallback cards were needed.
+- **Extras added:** clickable "power words" under each explanation box; a "counting the votes" ballot-box animation; an election-rosette result; confetti; progress saved on the device if the page is refreshed.
