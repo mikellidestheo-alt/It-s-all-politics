@@ -15,18 +15,23 @@ Answers stay on the student's own device. Nothing is sent or stored anywhere els
 
 ## Play it
 
-Once GitHub Pages is switched on (see below), the quiz lives at:
+The quiz lives at:
 
 **https://mikellidestheo-alt.github.io/It-s-all-politics/**
 
 You can also download the repo and open `index.html` in a browser. No installation is needed.
 
-## Switching on GitHub Pages (one-off)
+## How the site is published
+
+Every push to `main` runs the **Deploy to GitHub Pages** workflow (`.github/workflows/pages.yml`), which
+publishes the quiz automatically. You can see each run under the repo's **Actions** tab, and re-run it
+by hand from there (*Run workflow*).
+
+If the first run fails at *Set up Pages* (GitHub sometimes won't let a workflow switch Pages on by itself):
 
 1. On GitHub, open the repo, go to **Settings → Pages**.
-2. Under *Build and deployment*, choose **Deploy from a branch**.
-3. Select the branch that contains the quiz (normally `main`) and the **/ (root)** folder, then **Save**.
-4. After a minute or two, the link above goes live.
+2. Under *Build and deployment → Source*, choose **GitHub Actions**.
+3. Go to **Actions → Deploy to GitHub Pages → Run workflow**. After a minute or two, the link above goes live.
 
 ## Editing the quiz
 
@@ -89,4 +94,5 @@ assets/images/people  thinker and politician portraits
 assets/audio/music    music tracks
 assets/fonts          Fraunces, Nunito, Caveat (SIL Open Font Licence)
 tools/credits-data    licence metadata used to build the credits page
+.github/workflows     pages.yml publishes the site to GitHub Pages
 ```
