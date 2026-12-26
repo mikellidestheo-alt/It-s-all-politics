@@ -1,0 +1,13 @@
+.git
+.github
+.gitignore
+.assetsignore
+.claude
+.wrangler
+node_modules
+wrangler.jsonc
+package.json
+package-lock.json
+README.md
+PLAN.md
+tools
